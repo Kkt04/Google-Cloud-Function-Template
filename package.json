@@ -1,0 +1,26 @@
+{
+    "name": "google-cloud-function-template",
+    "version": "1.0.0",
+    "description": "Production-ready Google Cloud Function Template with routing and middleware",
+    "main": "index.js",
+    "scripts": {
+      "lint": "eslint .",
+      "lint:fix": "eslint . --fix",
+      "test": "echo \"Error: no test specified\" && exit 1",
+      "dev": "NODE_OPTIONS='-r dotenv/config' npx @google-cloud/functions-framework --target=main --port=8081"
+    },
+    "author": "Kalash kumari thakur",
+    "license": "ISC",
+    "dependencies": {
+      "@babel/eslint-parser": "^7.23.10",
+      "axios": "^1.6.7",
+      "body-parser": "^1.20.3"
+    },
+    "devDependencies": {
+      "@google-cloud/functions-framework": "^3.3.0",
+      "dotenv": "^16.4.5",
+      "eslint": "^8.57.0",
+      "eslint-config-airbnb-base": "^15.0.0",
+      "eslint-plugin-import": "^2.29.1"
+    }
+  }
